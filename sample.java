@@ -782,7 +782,7 @@ class main {
         String a,b,c;
         a=obj.nextLine();
         b=obj.nextLine();
-        c=a+=b;
+        c=a+b;
         System.out.println("The concatenation of string is : "+c);
     }
 }
